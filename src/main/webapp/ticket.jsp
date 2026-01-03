@@ -40,10 +40,11 @@ body {
 
 /* ===== TICKET CARD ===== */
 .ticket {
-    max-width: 720px;
-    margin: 30px auto;
+    width: 100%;
+    max-width: min(960px, 95%);
+    margin: auto;
+    padding: clamp(1rem, 2vw, 2.5rem);
     background: #ffffff;
-    padding: 24px;
     border-radius: 12px;
     box-shadow: 0 12px 25px rgba(0,0,0,0.15);
     border-left: 8px solid #2563eb;

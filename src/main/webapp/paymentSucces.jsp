@@ -50,11 +50,12 @@ body {
 
 /* ===== CARD ===== */
 .container {
-	width: 100%;
-	max-width: 620px;
+    width: 100%;
+    max-width: min(960px, 95%);
+    margin: auto;
+    padding: clamp(1rem, 2vw, 2.5rem);
 	background: #ffffff;
 	border-radius: 20px;
-	padding: 2rem;
 	box-shadow: 0 30px 60px rgba(0, 0, 0, 0.35);
 }
 

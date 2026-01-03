@@ -23,10 +23,11 @@ body {
 
 .container {
     width: 100%;
-    max-width: 420px;
+    max-width: min(960px, 95%);
+    margin: auto;
+    padding: clamp(1rem, 2vw, 2.5rem);
     background: #ffffff;
     border-radius: 18px;
-    padding: 1rem;
     box-shadow: 0 30px 60px rgba(0, 0, 0, 0.35);
     display: flex;
     flex-direction: column;

@@ -42,7 +42,7 @@ public class PaymentServlet extends HttpServlet {
 			// ===== CREATE BOOKING =====
 			Booking booking = new Booking(passenger, bus, new int[seatCount], seatCount, travelDate);
 
-			String bookingId = booking.getBookingId();
+			String bookingId = booking.generateBookingId();
 			System.out.print("pass booking 1");
 			// ===== INSERT BOOKING =====
 			BookingDBMS.insertBookingDetails(bookingId, passengerId, bus.getBusName(), seatCount, totalAmount,
@@ -77,11 +77,9 @@ public class PaymentServlet extends HttpServlet {
 					String.join(",", seatNumbers), paidAmount,imagePath);
 
 			// Send email with ONLY pdf
-
-			new Thread(() -> {
-				SendEmail.sendTicketByEmail(passenger.getEmail(), pdfPath);
-			}).start();
-
+			  new Thread(() -> { SendEmail.sendTicketByEmail(passenger.getEmail(),
+			  pdfPath); }).start();
+			 
 			// Store PDF path (optional)
 			session.setAttribute("ticketPdfPath", pdfPath);
 

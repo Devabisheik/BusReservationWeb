@@ -72,30 +72,8 @@ public class Bus {
     }
 
 
-
-
-    public void releaseSeat(int seatNo) {
-        if (!seatStatus[seatNo]) return;
-        seatStatus[seatNo] = false;
-        availableSeats++;
-    }
-
     public int getAvailableSeats() {
         return availableSeats;
     }
-
-    public String getBusDetails() {
-        return "\nBUS NAME: " + busName +
-                "\tBUS NUMBER: " + busNumber +
-                "\tDESTINATION: " + destination +
-                "\tPER HEAD AMOUNT: " + perSeatAmount +
-                "\tTOTAL SEATS: " + totalSeats +
-                "\tAVAILABLE SEATS: " + availableSeats;
-    }
-
-    public int calculateAmount(int numberSeat) {
-        return getPerSeatAmount() * numberSeat;
-    }
-
 
 }

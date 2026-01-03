@@ -8,9 +8,7 @@ public class Booking {
     private Passenger passenger;
     private Bus bus;
     private int[] seatNumbers;
-    private Ticket ticket;
     private LocalDate bookingDate;
-    private String status;
     private int bookedSeats;
 
     public Booking(Passenger p, Bus b, int[] seatNumbers, int count,LocalDate date) {
@@ -19,14 +17,6 @@ public class Booking {
         this.seatNumbers = seatNumbers;
         this.bookedSeats = count;
         this.bookingDate =date;
-        ticket = new Ticket(
-                passenger,
-                bus,
-                seatNumbers,
-                bookingId,
-                bookingDate,
-                bookedSeats
-        );
     }
 
   public  Booking(Passenger p, Bus b,  int count,LocalDate date) {
@@ -34,14 +24,6 @@ public class Booking {
         this.bus = b;
         this.bookedSeats = count;
         this.bookingDate =date;
-        ticket = new Ticket(
-                passenger,
-                bus,
-                seatNumbers,
-                bookingId,
-                bookingDate,
-                bookedSeats
-        );
     }
 
     public LocalDate getBookingDate() {
@@ -66,18 +48,6 @@ public class Booking {
         return "BID" + UUID.randomUUID().toString().replace("-", "").substring(0, 7).toUpperCase();
     }
 
-
-    public String getBookingId() {
-        return bookingId;
-    }
-
-    public Ticket getTicket() {
-        return ticket;
-    }
-
-    public void setTicket(Ticket ticket) {
-        this.ticket = ticket;
-    }
 
     public String getBookingDetails() {
         return "BOOKING ID: " + bookingId + "\n"

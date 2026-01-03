@@ -18,8 +18,6 @@ public class BusDBMS {
 					rs.getString(5), rs.getInt(6), rs.getInt(7));
 			buses.add(bus);
 		}
-	    System.out.println("TOTAL BUSES = " + buses.size());
-
 		return buses;
 	}
 
